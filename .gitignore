@@ -1,0 +1,25 @@
+# Виртуальное окружение
+venv/
+ENV/
+env/
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Логи
+*.log
+
+# Настройки IDE / редакторов
+.vscode/
+.idea/
+
+db.sqlite3
+
+*/migrations/*.py
+!*/migrations/__init__.py
+
+# Статические файлы
+staticfiles/
+media/
